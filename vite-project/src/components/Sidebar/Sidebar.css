@@ -1,0 +1,81 @@
+
+
+
+.sidebar{
+min-height: 100vh;
+display:inline-flex;
+flex-direction: column;
+justify-content: space-between;
+background-color: #f0f4f9;
+padding: 25px 15px;
+}
+
+.sidebar img{
+  width: 20px;
+}
+
+.menu{
+  display: block;
+ margin-left: 10px;
+  cursor: pointer;
+  margin-bottom: 50px;
+}
+
+.newchat{
+  margin-top: 20px;
+  display:inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  background-color: #e6eaf1;
+  border-radius: 20px;
+  cursor: pointer;
+  color: rgb(0, 0, 0);
+  font-size: 14px;
+}
+
+.sidebar .recent{
+display: flex;
+flex-direction: column;
+
+}
+
+.recent .recent-title{
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+ .sidebar .recent-entry{
+  display: flex;
+  align-items: start;
+  padding: 10px ;
+  padding-right: 15px;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: #e7e9ed;
+  margin-bottom: 10px;
+  
+}
+
+
+ .sidebar .recent-entry:hover{
+  
+background-color: #c1c1c6;
+color: #181717;
+
+}
+
+.sidebar .bottom{
+    display: flex;
+  flex-direction: column;
+}
+
+.sidebar .bottom-item{
+  font-size: 14px;
+  gap: 5px;
+  /* align-items: center; */
+ justify-content:center
+
+}
+
+
